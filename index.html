@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flowra — Automate Your Workflow</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor-blob" id="cursorBlob"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">
+      <span class="logo-mark">◈</span> flowra
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="nav-login">Log in</a>
+      <a href="#pricing" class="btn-primary nav-btn">Start Free Trial</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+    <div class="hero-glow glow-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Just launched — v2.0 is here
+        <span class="badge-arrow">→</span>
+      </div>
+      <h1 class="hero-title">
+        Your team runs on<br/>
+        <span class="title-highlight">autopilot.</span>
+      </h1>
+      <p class="hero-sub">Flowra connects your tools, automates your workflows, and gives your team back 10+ hours every week. No code required.</p>
+      <div class="hero-cta">
+        <a href="#pricing" class="btn-primary btn-lg">Start for Free — No Card Needed</a>
+        <a href="#how" class="btn-ghost">
+          <span class="play-icon">▶</span> See How It Works
+        </a>
+      </div>
+      <p class="hero-social-proof">
+        <span class="avatars">
+          <span class="av" style="background:#6366f1"></span>
+          <span class="av" style="background:#ec4899"></span>
+          <span class="av" style="background:#f59e0b"></span>
+          <span class="av" style="background:#10b981"></span>
+          <span class="av" style="background:#3b82f6"></span>
+        </span>
+        <span>Trusted by <strong>12,000+</strong> teams worldwide</span>
+      </p>
+    </div>
+
+    <!-- DASHBOARD MOCKUP -->
+    <div class="hero-visual">
+      <div class="dashboard-mockup">
+        <div class="mockup-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="mockup-url">app.flowra.io/dashboard</span>
+        </div>
+        <div class="mockup-body">
+          <div class="mockup-sidebar">
+            <div class="sidebar-logo">◈ flowra</div>
+            <div class="sidebar-item active">⚡ Dashboard</div>
+            <div class="sidebar-item">🔁 Workflows</div>
+            <div class="sidebar-item">📊 Analytics</div>
+            <div class="sidebar-item">🔗 Integrations</div>
+            <div class="sidebar-item">⚙️ Settings</div>
+          </div>
+          <div class="mockup-main">
+            <div class="mockup-header">
+              <span class="mockup-greeting">Good morning, Sarah 👋</span>
+              <div class="mockup-search">Search...</div>
+            </div>
+            <div class="mockup-stats">
+              <div class="mstat blue"><span class="mstat-num">2,847</span><span class="mstat-label">Tasks Automated</span><span class="mstat-trend up">↑ 24%</span></div>
+              <div class="mstat green"><span class="mstat-num">142h</span><span class="mstat-label">Time Saved</span><span class="mstat-trend up">↑ 18%</span></div>
+              <div class="mstat purple"><span class="mstat-num">98.4%</span><span class="mstat-label">Uptime</span><span class="mstat-trend up">↑ 0.2%</span></div>
+            </div>
+            <div class="mockup-flow">
+              <div class="flow-title">Active Workflows</div>
+              <div class="flow-item"><span class="flow-icon">📧</span><span class="flow-name">Email → Notion</span><span class="flow-badge on">ON</span></div>
+              <div class="flow-item"><span class="flow-icon">📅</span><span class="flow-name">Calendar Sync</span><span class="flow-badge on">ON</span></div>
+              <div class="flow-item"><span class="flow-icon">💬</span><span class="flow-name">Slack Alerts</span><span class="flow-badge on">ON</span></div>
+            </div>
+          </div>
+        </div>
+        <!-- Floating notification -->
+        <div class="notif-popup">
+          <span class="notif-icon">✅</span>
+          <div><strong>Workflow completed</strong><span>Saved 47 min today</span></div>
+        </div>
+        <!-- Floating integration pill -->
+        <div class="integration-pill pill-1"><span>🔗</span> Slack connected</div>
+        <div class="integration-pill pill-2"><span>⚡</span> 12 tasks automated</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <div class="logos-section">
+    <p class="logos-label">Integrated with the tools your team already loves</p>
+    <div class="logos-row">
+      <span class="logo-chip">Slack</span>
+      <span class="logo-chip">Notion</span>
+      <span class="logo-chip">Google Drive</span>
+      <span class="logo-chip">HubSpot</span>
+      <span class="logo-chip">Salesforce</span>
+      <span class="logo-chip">Jira</span>
+      <span class="logo-chip">GitHub</span>
+      <span class="logo-chip">Stripe</span>
+      <span class="logo-chip">Figma</span>
+      <span class="logo-chip">Zapier</span>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <section class="features section" id="features">
+    <div class="section-label">Features</div>
+    <h2 class="section-title">Everything your team needs.<br/><span class="gradient-text">Nothing they don't.</span></h2>
+    <p class="section-sub">Flowra is purpose-built for modern teams — powerful enough for enterprise, simple enough for anyone.</p>
+
+    <div class="features-grid">
+      <div class="feat-card feat-large reveal-up">
+        <div class="feat-icon-wrap blue-icon"><span>⚡</span></div>
+        <h3>Visual Workflow Builder</h3>
+        <p>Drag, drop, and connect. Build powerful automations in minutes with our no-code visual canvas — no engineering degree required.</p>
+        <div class="feat-mockup-mini">
+          <div class="fmm-node">Start</div>
+          <div class="fmm-arrow">→</div>
+          <div class="fmm-node active">Filter</div>
+          <div class="fmm-arrow">→</div>
+          <div class="fmm-node">Notify</div>
+          <div class="fmm-arrow">→</div>
+          <div class="fmm-node green">Done ✓</div>
+        </div>
+      </div>
+      <div class="feat-card reveal-up" data-delay="100">
+        <div class="feat-icon-wrap purple-icon"><span>🔗</span></div>
+        <h3>200+ Integrations</h3>
+        <p>Connect every tool in your stack instantly. From Slack to Salesforce, we speak fluent API so you don't have to.</p>
+        <div class="integration-dots">
+          <span>Slack</span><span>Notion</span><span>Drive</span><span>+197</span>
+        </div>
+      </div>
+      <div class="feat-card reveal-up" data-delay="200">
+        <div class="feat-icon-wrap green-icon"><span>📊</span></div>
+        <h3>Real-Time Analytics</h3>
+        <p>See exactly which workflows are saving the most time. Data-driven decisions start with data you can actually understand.</p>
+      </div>
+      <div class="feat-card reveal-up" data-delay="300">
+        <div class="feat-icon-wrap orange-icon"><span>🛡️</span></div>
+        <h3>Enterprise Security</h3>
+        <p>SOC 2 Type II certified. End-to-end encryption, SSO, role-based access controls, and 99.9% uptime SLA.</p>
+      </div>
+      <div class="feat-card feat-wide reveal-up" data-delay="100">
+        <div class="feat-icon-wrap blue-icon"><span>🤖</span></div>
+        <h3>AI-Powered Suggestions</h3>
+        <p>Flowra's AI watches how your team works and proactively suggests automations you haven't thought of yet. It gets smarter the more you use it.</p>
+        <div class="ai-suggestion">
+          <span class="ai-tag">AI Suggestion</span>
+          <p>"You manually copy data from Gmail to Sheets every morning. Want me to automate that?"</p>
+          <div class="ai-actions"><button class="ai-yes">Yes, do it! ✨</button><button class="ai-no">Not now</button></div>
+        </div>
+      </div>
+      <div class="feat-card reveal-up" data-delay="200">
+        <div class="feat-icon-wrap pink-icon"><span>👥</span></div>
+        <h3>Team Collaboration</h3>
+        <p>Share workflows, leave comments, set permissions. Your whole team, always in sync.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works section" id="how">
+    <div class="hiw-bg"></div>
+    <div class="section-label">How It Works</div>
+    <h2 class="section-title">Up and running in <span class="gradient-text">3 minutes.</span></h2>
+    <p class="section-sub">Seriously. Most teams have their first automation live before their coffee gets cold.</p>
+    <div class="steps-container">
+      <div class="step reveal-up">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <h3>Connect Your Tools</h3>
+          <p>Add your apps with one click. Flowra supports 200+ integrations with OAuth — no API keys, no setup headaches.</p>
+        </div>
+        <div class="step-visual sv-1">
+          <div class="sv-icon-grid">
+            <span>📧</span><span>💬</span><span>📅</span><span>📊</span>
+          </div>
+          <div class="sv-arrow">Connected ✓</div>
+        </div>
+      </div>
+      <div class="step-connector reveal-up"></div>
+      <div class="step reveal-up" data-delay="150">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <h3>Build Your Workflow</h3>
+          <p>Use our visual canvas to design exactly what should happen, when. Or pick from 500+ pre-built templates.</p>
+        </div>
+        <div class="step-visual sv-2">
+          <div class="mini-canvas">
+            <div class="mc-node trigger">Trigger</div>
+            <div class="mc-line"></div>
+            <div class="mc-node action">Action</div>
+            <div class="mc-line"></div>
+            <div class="mc-node done">Done</div>
+          </div>
+        </div>
+      </div>
+      <div class="step-connector reveal-up"></div>
+      <div class="step reveal-up" data-delay="300">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <h3>Sit Back & Save Time</h3>
+          <p>Hit publish. Flowra runs your automations 24/7 in the background. Watch the time savings stack up in real-time.</p>
+        </div>
+        <div class="step-visual sv-3">
+          <div class="time-saved">
+            <span class="ts-num">+47min</span>
+            <span class="ts-label">saved today</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METRICS STRIP -->
+  <div class="metrics-strip">
+    <div class="metric-item reveal-up">
+      <span class="metric-num">10M+</span>
+      <span class="metric-label">Workflows Run Monthly</span>
+    </div>
+    <div class="metric-divider"></div>
+    <div class="metric-item reveal-up" data-delay="100">
+      <span class="metric-num">12,000+</span>
+      <span class="metric-label">Teams Using Flowra</span>
+    </div>
+    <div class="metric-divider"></div>
+    <div class="metric-item reveal-up" data-delay="200">
+      <span class="metric-num">$4.2M</span>
+      <span class="metric-label">In Time Saved (This Month)</span>
+    </div>
+    <div class="metric-divider"></div>
+    <div class="metric-item reveal-up" data-delay="300">
+      <span class="metric-num">99.9%</span>
+      <span class="metric-label">Uptime SLA</span>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="section-label">Reviews</div>
+    <h2 class="section-title">Don't take our word for it.</h2>
+    <p class="section-sub">Here's what real teams say after switching to Flowra.</p>
+    <div class="testi-grid">
+      <div class="testi-card tc-featured reveal-up">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Flowra saved our ops team 20 hours a week from day one. We automated our entire client onboarding in an afternoon. I genuinely can't imagine running our business without it."</p>
+        <div class="testi-author">
+          <div class="ta-av" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)"></div>
+          <div><strong>Rachel Torres</strong><span>COO, Brightloop Inc.</span></div>
+        </div>
+      </div>
+      <div class="testi-card reveal-up" data-delay="100">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Finally — an automation tool that doesn't require a developer. Our marketing team set up 12 workflows in the first week. It's genuinely magical."</p>
+        <div class="testi-author">
+          <div class="ta-av" style="background:linear-gradient(135deg,#ec4899,#f43f5e)"></div>
+          <div><strong>David Kim</strong><span>Head of Marketing, Novu</span></div>
+        </div>
+      </div>
+      <div class="testi-card reveal-up" data-delay="200">
+        <div class="testi-stars">★★★★★</div>
+        <p>"We evaluated 6 automation platforms. Flowra won on every metric — ease of use, integrations, pricing, and support. The decision was easy."</p>
+        <div class="testi-author">
+          <div class="ta-av" style="background:linear-gradient(135deg,#10b981,#059669)"></div>
+          <div><strong>Aisha Patel</strong><span>VP Engineering, Corestack</span></div>
+        </div>
+      </div>
+      <div class="testi-card reveal-up" data-delay="100">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The AI suggestions feature is scary accurate. It found 3 automation opportunities I'd been manually doing for months and just... fixed them."</p>
+        <div class="testi-author">
+          <div class="ta-av" style="background:linear-gradient(135deg,#f59e0b,#d97706)"></div>
+          <div><strong>Marco Silva</strong><span>Founder, Launchpad Studio</span></div>
+        </div>
+      </div>
+      <div class="testi-card reveal-up" data-delay="200">
+        <div class="testi-stars">★★★★★</div>
+        <p>"We're a 4-person startup. Flowra makes us run like a 20-person team. It handles all the repetitive glue work so we can focus on building the product."</p>
+        <div class="testi-author">
+          <div class="ta-av" style="background:linear-gradient(135deg,#3b82f6,#2563eb)"></div>
+          <div><strong>Yuki Nakamura</strong><span>CTO, Driftly</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing section" id="pricing">
+    <div class="pricing-bg"></div>
+    <div class="section-label">Pricing</div>
+    <h2 class="section-title">Simple pricing.<br/><span class="gradient-text">No surprises.</span></h2>
+    <p class="section-sub">Start free forever. Upgrade when you're ready. Cancel anytime.</p>
+
+    <div class="pricing-toggle">
+      <span class="pt-label">Monthly</span>
+      <div class="toggle-switch" id="billingToggle">
+        <div class="toggle-thumb"></div>
+      </div>
+      <span class="pt-label">Annually <span class="save-badge">Save 20%</span></span>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="plan-card reveal-up">
+        <div class="plan-name">Free</div>
+        <div class="plan-price"><span class="price-amount">$0</span><span class="price-period">/mo</span></div>
+        <p class="plan-desc">Perfect for individuals and small experiments.</p>
+        <ul class="plan-features">
+          <li><span class="pf-check">✓</span> 5 active workflows</li>
+          <li><span class="pf-check">✓</span> 1,000 tasks/month</li>
+          <li><span class="pf-check">✓</span> 10 integrations</li>
+          <li><span class="pf-check">✓</span> Community support</li>
+          <li class="pf-no"><span class="pf-x">✕</span> AI suggestions</li>
+          <li class="pf-no"><span class="pf-x">✕</span> Team collaboration</li>
+        </ul>
+        <a href="#" class="btn-outline plan-btn">Get Started Free</a>
+      </div>
+
+      <div class="plan-card plan-popular reveal-up" data-delay="150">
+        <div class="popular-badge">Most Popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price">
+          <span class="price-amount monthly-price">$29</span>
+          <span class="price-amount annual-price" style="display:none">$23</span>
+          <span class="price-period">/mo</span>
+        </div>
+        <p class="plan-desc">For growing teams who want to move faster.</p>
+        <ul class="plan-features">
+          <li><span class="pf-check">✓</span> Unlimited workflows</li>
+          <li><span class="pf-check">✓</span> 50,000 tasks/month</li>
+          <li><span class="pf-check">✓</span> 200+ integrations</li>
+          <li><span class="pf-check">✓</span> Priority support</li>
+          <li><span class="pf-check">✓</span> AI suggestions</li>
+          <li><span class="pf-check">✓</span> Up to 10 team members</li>
+        </ul>
+        <a href="#" class="btn-primary plan-btn">Start Free 14-Day Trial</a>
+      </div>
+
+      <div class="plan-card reveal-up" data-delay="300">
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-price"><span class="price-amount">Custom</span></div>
+        <p class="plan-desc">For large teams that need control, security, and scale.</p>
+        <ul class="plan-features">
+          <li><span class="pf-check">✓</span> Unlimited everything</li>
+          <li><span class="pf-check">✓</span> Dedicated infrastructure</li>
+          <li><span class="pf-check">✓</span> SSO & SAML</li>
+          <li><span class="pf-check">✓</span> 24/7 dedicated support</li>
+          <li><span class="pf-check">✓</span> Custom SLA</li>
+          <li><span class="pf-check">✓</span> Onboarding & training</li>
+        </ul>
+        <a href="#" class="btn-outline plan-btn">Talk to Sales</a>
+      </div>
+    </div>
+    <p class="pricing-note">All plans include a 14-day free trial · No credit card required · Cancel anytime</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section section">
+    <div class="section-label">FAQ</div>
+    <h2 class="section-title">Common <span class="gradient-text">questions.</span></h2>
+    <div class="faq-grid">
+      <div class="faq-item reveal-up" data-delay="0">
+        <div class="faq-q">Do I need to know how to code?</div>
+        <div class="faq-a">Absolutely not. Flowra is designed to be used by anyone — from marketers to founders to ops teams. If you can drag and drop, you can build with Flowra.</div>
+      </div>
+      <div class="faq-item reveal-up" data-delay="100">
+        <div class="faq-q">Can I migrate from Zapier or Make?</div>
+        <div class="faq-a">Yes! We have a one-click import tool for Zapier zaps and Make scenarios. Most migrations take under 5 minutes.</div>
+      </div>
+      <div class="faq-item reveal-up" data-delay="0">
+        <div class="faq-q">Is my data secure?</div>
+        <div class="faq-a">We're SOC 2 Type II certified. Your data is encrypted at rest and in transit. We never sell or share your data. Period.</div>
+      </div>
+      <div class="faq-item reveal-up" data-delay="100">
+        <div class="faq-q">What happens after my trial ends?</div>
+        <div class="faq-a">You'll be moved to the Free plan automatically — no charges, no surprises. Your workflows are preserved and you can upgrade whenever you're ready.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta section">
+    <div class="fcta-glow"></div>
+    <div class="fcta-inner">
+      <div class="fcta-badge">🚀 Join 12,000+ teams already using Flowra</div>
+      <h2>Stop doing manually<br/>what software can do <span class="gradient-text">automatically.</span></h2>
+      <p>Start your free trial today. No credit card required. Set up in minutes.</p>
+      <div class="fcta-actions">
+        <a href="#pricing" class="btn-primary btn-lg">Start for Free</a>
+        <a href="#" class="btn-ghost">Book a Demo →</a>
+      </div>
+      <div class="fcta-guarantee">
+        <span>✓ Free forever plan</span>
+        <span>✓ No credit card</span>
+        <span>✓ Cancel anytime</span>
+        <span>✓ Setup in 3 min</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-mark">◈</span> flowra</div>
+        <p>Automate your workflow.<br/>Reclaim your time.</p>
+        <div class="footer-socials">
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Product</h4><a href="#">Features</a><a href="#">Integrations</a><a href="#">Pricing</a><a href="#">Changelog</a><a href="#">Roadmap</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a><a href="#">Press</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="#">Documentation</a><a href="#">Templates</a><a href="#">Community</a><a href="#">Status</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Security</a><a href="#">Cookies</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Flowra, Inc. All rights reserved.</span>
+      <span>Made with ♥ for productive teams</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // ── CURSOR BLOB ───────────────────────────────────────────
+    const blob = document.getElementById('cursorBlob');
+    let mx = -200, my = -200, bx = -200, by = -200;
+    document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+    (function animBlob() {
+      bx += (mx - bx) * 0.08; by += (my - by) * 0.08;
+      blob.style.transform = `translate(${bx - 200}px, ${by - 200}px)`;
+      requestAnimationFrame(animBlob);
+    })();
+
+    // ── NAVBAR ────────────────────────────────────────────────
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ── HAMBURGER ─────────────────────────────────────────────
+    document.getElementById('hamburger').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('open');
+      this.classList.toggle('active');
+    });
+
+    // ── HERO ENTRANCE ─────────────────────────────────────────
+    gsap.from('.hero-badge',        { opacity:0, y:20, duration:.7, delay:.2 });
+    gsap.from('.hero-title',        { opacity:0, y:50, duration:1,  delay:.4, ease:'power3.out' });
+    gsap.from('.hero-sub',          { opacity:0, y:30, duration:.8, delay:.7 });
+    gsap.from('.hero-cta',          { opacity:0, y:30, duration:.8, delay:.9 });
+    gsap.from('.hero-social-proof', { opacity:0, y:20, duration:.7, delay:1.1 });
+    gsap.from('.hero-visual',       { opacity:0, y:60, duration:1.2, delay:.6, ease:'power3.out' });
+    gsap.from('.notif-popup',       { opacity:0, x:40, duration:.8, delay:1.4 });
+    gsap.from('.pill-1',            { opacity:0, x:-30,duration:.7, delay:1.6 });
+    gsap.from('.pill-2',            { opacity:0, x:30, duration:.7, delay:1.8 });
+
+    // ── SCROLL REVEALS ────────────────────────────────────────
+    document.querySelectorAll('.reveal-up').forEach(el => {
+      const delay = parseFloat(el.dataset.delay || 0) / 1000;
+      gsap.from(el, {
+        scrollTrigger: { trigger: el, start: 'top 90%' },
+        opacity:0, y:40, duration:.85, delay, ease:'power2.out'
+      });
+    });
+
+    // ── 3D TILT ON CARDS ──────────────────────────────────────
+    document.querySelectorAll('.feat-card, .plan-card, .testi-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width  - 0.5;
+        const y = (e.clientY - r.top)  / r.height - 0.5;
+        card.style.transform = `perspective(1000px) rotateX(${-y*5}deg) rotateY(${x*5}deg) translateY(-4px)`;
+      });
+      card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+    });
+
+    // ── PRICING TOGGLE ────────────────────────────────────────
+    let isAnnual = false;
+    document.getElementById('billingToggle').addEventListener('click', function() {
+      isAnnual = !isAnnual;
+      this.classList.toggle('on', isAnnual);
+      document.querySelectorAll('.monthly-price').forEach(el => el.style.display = isAnnual ? 'none' : 'inline');
+      document.querySelectorAll('.annual-price').forEach(el => el.style.display = isAnnual ? 'inline' : 'none');
+    });
+
+    // ── FAQ ACCORDION ─────────────────────────────────────────
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.querySelector('.faq-q').addEventListener('click', () => {
+        item.classList.toggle('open');
+      });
+    });
+
+    // ── COUNTER ANIMATION ─────────────────────────────────────
+    function animateCounters() {
+      document.querySelectorAll('.metric-num').forEach(el => {
+        const text = el.textContent;
+        const num = parseFloat(text.replace(/[^0-9.]/g, ''));
+        if (isNaN(num)) return;
+        const prefix = text.match(/^\D*/)?.[0] || '';
+        const suffix = text.slice((prefix + String(num)).length);
+        let start = 0;
+        const inc = num / 50;
+        const timer = setInterval(() => {
+          start = Math.min(start + inc, num);
+          el.textContent = prefix + (num % 1 !== 0 ? start.toFixed(1) : Math.floor(start).toLocaleString()) + suffix;
+          if (start >= num) clearInterval(timer);
+        }, 30);
+      });
+    }
+    ScrollTrigger.create({ trigger: '.metrics-strip', start: 'top 85%', onEnter: animateCounters, once: true });
+
+    // ── MOCKUP FLOAT ANIMATION ────────────────────────────────
+    gsap.to('.dashboard-mockup', {
+      y: -12, duration: 3, ease: 'sine.inOut', yoyo: true, repeat: -1
+    });
+    gsap.to('.notif-popup', {
+      y: -6, duration: 2.4, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 0.5
+    });
+
+    // ── HERO GLOW PARALLAX ────────────────────────────────────
+    document.addEventListener('mousemove', e => {
+      const x = (e.clientX / window.innerWidth  - 0.5) * 30;
+      const y = (e.clientY / window.innerHeight - 0.5) * 30;
+      document.querySelectorAll('.hero-glow').forEach((g, i) => {
+        const factor = (i + 1) * 0.4;
+        g.style.transform = `translate(${x * factor}px, ${y * factor}px)`;
+      });
+    });
+  </script>
+</body>
+</html>
